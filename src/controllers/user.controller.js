@@ -482,7 +482,7 @@ const getWatchHistory = asyncHandler(async(req, res) => {
 
 
 export {
-    registerUser,
+    registerUser, 
     loginUser,
     logoutUser,
     refreshAccessToken,
